@@ -1,0 +1,1 @@
+[package control安装](https://sublime.wbond.net/Package%20Control.sublime-package)
